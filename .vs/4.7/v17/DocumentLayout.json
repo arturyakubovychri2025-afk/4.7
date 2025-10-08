@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0430\u0434\u043C\u0456\u043D\\source\\repos\\4.7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EF07EA0A-4406-4682-98C5-7BF9A36B2044}|4.7\\4.7.vcxproj|C:\\Users\\\u0430\u0434\u043C\u0456\u043D\\source\\repos\\4.7\\4.7\\rdrlr.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{EF07EA0A-4406-4682-98C5-7BF9A36B2044}|4.7\\4.7.vcxproj|solutionrelative:4.7\\rdrlr.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "rdrlr.cpp",
+              "DocumentMoniker": "C:\\Users\\\u0430\u0434\u043C\u0456\u043D\\source\\repos\\4.7\\4.7\\rdrlr.cpp",
+              "RelativeDocumentMoniker": "4.7\\rdrlr.cpp",
+              "ToolTip": "C:\\Users\\\u0430\u0434\u043C\u0456\u043D\\source\\repos\\4.7\\4.7\\rdrlr.cpp",
+              "RelativeToolTip": "4.7\\rdrlr.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-07T14:26:27.074Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
